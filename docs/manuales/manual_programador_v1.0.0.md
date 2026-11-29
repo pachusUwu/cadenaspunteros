@@ -9,6 +9,8 @@ version: v1.0.0
 salida: manual_programador_v1.0.0.pdf
 ---
 
+**Autor:** Ian Quiroga – 5.º 3.ª · Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 # 1. Propósito del documento
 
 Este manual describe el funcionamiento interno del programa **cadenaspunteros**, un control de acceso por edad que opera sobre la memoria RAM mediante un puntero y desreferenciación. Explica las variables, el modelo de memoria, la compilación y las reglas para trabajar con punteros de forma segura.

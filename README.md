@@ -8,6 +8,8 @@ Sistema básico de control de acceso por edad en C++ que lee y evalúa el dato *
 
 Ian Quiroga – 5.º 3.ª
 
+Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
+
 ## Uso de punteros en la RAM
 
 ```cpp

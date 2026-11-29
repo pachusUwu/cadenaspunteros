@@ -4,6 +4,7 @@
   Curso: 5° Año 3° División
   Profesor: Prof. York
   Estudiante: Ian Quiroga - 5to 3ra
+  GitHub: pachusUwu (nombre visible: IanQuiroga)
   Archivo: main.cpp
   Objetivo: Control de accesos operando directamente sobre la RAM con punteros.
   ====================================================================
