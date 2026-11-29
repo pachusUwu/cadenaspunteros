@@ -80,4 +80,4 @@ g++ src/main.cpp -o src/cadenaspunteros.exe
 # 9. Guía de mantenimiento
 
 - Para cambiar la edad mínima, modificar la constante `18` de la condición (se recomienda declararla como `const int EDAD_MINIMA = 18;`).
-- Mantener los nombres del grupo en el encabezado de la salida (regla anticopia).
+- Mantener el nombre del estudiante en el encabezado de la salida (regla anticopia).

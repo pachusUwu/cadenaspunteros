@@ -4,11 +4,9 @@ Sistema básico de control de acceso por edad en C++ que lee y evalúa el dato *
 
 **E.E.S.T. N.° 1 "Eduardo Ader" – Vicente López** · Laboratorio de Programación 5° 3° · Prof. Mansilla Muñoz York E.
 
-## Integrantes
+## Estudiante
 
-- Ian Quiroga – código y pruebas
-- Santino Laudati – informe APA v7 y cuestionario
-- Dante Iglesias – esquema de RAM, capturas y repositorio
+Ian Quiroga – 5.º 3.ª
 
 ## Uso de punteros en la RAM
 
