@@ -10,6 +10,8 @@ Ian Quiroga – 5.º 3.ª
 
 Cuenta de GitHub: [pachusUwu](https://github.com/pachusUwu) · Nombre visible: **IanQuiroga**
 
+Repositorio en GitLab: https://gitlab.com/pachusUwu/cadenaspunteros.git
+
 ## Uso de punteros en la RAM
 
 ```cpp
