@@ -24,6 +24,8 @@ cout << *p;       // imprime el valor (ej. 18)
 
 ## Compilar y ejecutar
 
+Todos los comandos se escriben en la terminal integrada de Visual Studio Code (**Ctrl + Ñ**), con la carpeta `cadenaspunteros` abierta en VS Code. No se usa CMD, PowerShell ni MSYS2 por fuera de VS Code.
+
 ```powershell
 g++ src/main.cpp -o src/cadenaspunteros.exe
 .\src\cadenaspunteros.exe
